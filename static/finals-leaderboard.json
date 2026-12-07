@@ -27,10 +27,10 @@
           "award": "First Prize",
           "award_tier": "gold",
           "action_steps": 471.035,
-          "real_time": 0.4870333673424399,
+          "real_time": 1.5932195670197236,
           "inference_calls": 24952,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_02",
@@ -47,10 +47,10 @@
           "award": "Second Prize",
           "award_tier": "silver",
           "action_steps": 531.4,
-          "real_time": 1.8153228709608789,
+          "real_time": 3.147477914401422,
           "inference_calls": 13733,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_11",
@@ -67,10 +67,10 @@
           "award": "Second Prize",
           "award_tier": "silver",
           "action_steps": 679.265,
-          "real_time": 0.8837264790862313,
+          "real_time": 1.4376448204816448,
           "inference_calls": 35334,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_14",
@@ -87,10 +87,10 @@
           "award": "Second Prize",
           "award_tier": "silver",
           "action_steps": 772.64,
-          "real_time": 2.0854878136713695,
+          "real_time": 3.994591683893444,
           "inference_calls": 20176,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_03",
@@ -107,10 +107,10 @@
           "award": "Second Prize",
           "award_tier": "silver",
           "action_steps": 737.28,
-          "real_time": 1.5160146983839273,
+          "real_time": 2.523308017347695,
           "inference_calls": 20856,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_12",
@@ -127,10 +127,10 @@
           "award": "Second Prize",
           "award_tier": "silver",
           "action_steps": 772.935,
-          "real_time": 1.0051394751064187,
+          "real_time": 1.2778037659792372,
           "inference_calls": 10683,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_10",
@@ -147,10 +147,10 @@
           "award": "Third Prize",
           "award_tier": "bronze",
           "action_steps": 823.815,
-          "real_time": 0.7101595402057381,
+          "real_time": 0.7667376774983518,
           "inference_calls": 24310,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_06",
@@ -167,10 +167,10 @@
           "award": "Third Prize",
           "award_tier": "bronze",
           "action_steps": 838.86,
-          "real_time": 5.52784769874245,
+          "real_time": 5.641330656348559,
           "inference_calls": 4061,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_07",
@@ -187,10 +187,10 @@
           "award": "Third Prize",
           "award_tier": "bronze",
           "action_steps": 838.28,
-          "real_time": 1.8451030385759355,
+          "real_time": 1.9372971134980075,
           "inference_calls": 14922,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_13",
@@ -207,10 +207,10 @@
           "award": "Third Prize",
           "award_tier": "bronze",
           "action_steps": 873.435,
-          "real_time": 1.1129183417406103,
+          "real_time": 1.1212340485895944,
           "inference_calls": 15699,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_15",
@@ -227,10 +227,10 @@
           "award": "Third Prize",
           "award_tier": "bronze",
           "action_steps": 880.175,
-          "real_time": 2.106944262350305,
+          "real_time": 2.0965413254912013,
           "inference_calls": 14798,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_04",
@@ -247,10 +247,10 @@
           "award": "Third Prize",
           "award_tier": "bronze",
           "action_steps": 857.685,
-          "real_time": 0.7939059526432884,
+          "real_time": 1.0921960438302662,
           "inference_calls": 14168,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_19",
@@ -265,10 +265,10 @@
           "weighted_score": 9.375,
           "rank": 13,
           "action_steps": 902.38,
-          "real_time": 0.6982105459871683,
+          "real_time": null,
           "inference_calls": 66700,
           "metrics_episodes": 180,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_05",
@@ -283,10 +283,10 @@
           "weighted_score": 7.125,
           "rank": 14,
           "action_steps": 944.79,
-          "real_time": 0.7439779487172913,
+          "real_time": 1.8903165682754612,
           "inference_calls": 33390,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_18",
@@ -301,10 +301,10 @@
           "weighted_score": 1.125,
           "rank": 15,
           "action_steps": 987.68,
-          "real_time": 2.2776052784554923,
+          "real_time": 2.6156177196610493,
           "inference_calls": 9384,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_08",
@@ -319,10 +319,10 @@
           "weighted_score": 0.75,
           "rank": 16,
           "action_steps": 990.53,
-          "real_time": 0.5663083191353254,
+          "real_time": 0.5715782273091138,
           "inference_calls": 104714,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_09",
@@ -337,10 +337,10 @@
           "weighted_score": 0.375,
           "rank": 17,
           "action_steps": 998.775,
-          "real_time": 1.051551529609487,
+          "real_time": 1.3218434732970243,
           "inference_calls": 24301,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_17",
@@ -355,10 +355,10 @@
           "weighted_score": 0.375,
           "rank": 17,
           "action_steps": 995.49,
-          "real_time": 0.4881629208429756,
+          "real_time": 0.6213806626412053,
           "inference_calls": 60958,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         },
         {
           "team_id": "finalist_21",
@@ -373,10 +373,10 @@
           "weighted_score": 0.0,
           "rank": 19,
           "action_steps": 1000.0,
-          "real_time": 0.4753628579526828,
+          "real_time": 0.9703854102701946,
           "inference_calls": 86668,
           "metrics_episodes": 200,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
         }
       ]
     },
@@ -4102,5 +4102,5 @@
     }
   ],
   "metrics_source": "All 3780 scored physical attempt identities matched to station result manifests and metrics on 2026-12-07. Archived/invalid attempts excluded. Raw evidence remains unchanged.",
-  "metrics_aggregation": "Action Steps: successful episodes use their recorded action steps; failed episodes count as 1000 steps. Official unmeasured zero adjudications also receive the 1000-step display penalty, not a measured execution. Mean over 20 slots per task or 200 overall. Inference (ms): sum of recorded inference_seconds divided by returned chunk count. No-return episodes do not create a zero timing sample. Timing, scores and rankings are unchanged."
+  "metrics_aggregation": "Action Steps: successful episodes use recorded action steps; failed episodes count as 1000. Unmeasured official zero adjudications receive the 1000-step display penalty, not a measured execution. Mean over 20 task slots or 200 overall. Task Inference (ms): recorded policy RPC duration divided by recorded call count across successful and failed episodes. Overall Inference: equal-weight mean of the ten task means, matching the preliminary aggregation; unavailable task timing stays unset. No fixed failure-time penalty and no invented zero-time samples. Raw evidence, scores and ranks unchanged."
 }
