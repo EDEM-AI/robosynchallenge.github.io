@@ -88,6 +88,32 @@
 .workshop-paper-table th, .workshop-awards-table th { text-align: left; padding: 14px 18px; font-size: 14px; background: rgba(191, 212, 231, 0.25); border-bottom: 1px solid var(--line); font-weight: 500; }
 .workshop-table-empty { height: 145px; text-align: center; color: var(--ink-soft); font-size: 16px; border-bottom: 1px solid var(--line); }
 .workshop-table-empty svg { margin-right: 8px; vertical-align: middle; color: var(--accent); }
+.workshop-awards-shell { overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 255, 255, 0.84); }
+.workshop-awards-table .workshop-award-column { width: 18%; }
+.workshop-awards-table .workshop-team-column { width: 26%; }
+.workshop-awards-table thead th { padding: 18px 24px; background: #eeeae2; color: var(--ink-soft); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.workshop-awards-table tbody td { padding: 20px 24px; border-bottom: 1px solid var(--line); vertical-align: middle; overflow-wrap: anywhere; }
+.workshop-awards-table tbody tr:last-child td { border-bottom: 0; }
+.workshop-awards-table tbody tr:first-child { background: #fbf6e7; }
+.workshop-awards-table .workshop-award-group-start td { border-top: 3px solid #eeeae2; }
+.workshop-awards-table td:nth-child(2) strong { font-family: "Fraunces", Georgia, serif; font-size: 19px; font-weight: 600; }
+.workshop-awards-table td:nth-child(3) { color: var(--ink-soft); font-size: 14px; line-height: 1.6; }
+.workshop-award-label { display: inline-block; border-radius: 6px; padding: 5px 11px; font-size: 12px; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+.workshop-award-gold { color: #63480c; background: #f0dea1; }
+.workshop-award-silver { color: #3d4a58; background: #e1e6ec; }
+.workshop-award-bronze { color: #6b432c; background: #edd4c0; }
+@media (max-width: 640px) {
+  .workshop-awards-table, .workshop-awards-table tbody { display: block; }
+  .workshop-awards-table colgroup { display: none; }
+  .workshop-awards-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .workshop-awards-table tbody tr { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px 14px; padding: 20px; border-bottom: 1px solid var(--line); }
+  .workshop-awards-table tbody tr:last-child { border-bottom: 0; }
+  .workshop-awards-table tbody td { display: block; padding: 0; border: 0; }
+  .workshop-awards-table td:nth-child(2) strong { font-size: 17px; }
+  .workshop-awards-table td:nth-child(3) { grid-column: 1 / -1; font-size: 13px; }
+  .workshop-awards-table .workshop-award-group-start { border-top: 3px solid #eeeae2; }
+  .workshop-awards-table .workshop-award-group-start td { border-top: 0; }
+}
 .workshop-recording-stage { position: relative; aspect-ratio: 2.2; max-width: 1080px; margin-inline: auto; overflow: hidden; }
 .workshop-recording-card { position: absolute; left: 18%; top: 8%; width: 64%; padding: 0; border: 0; background: none; font: inherit; color: var(--ink); transition: transform 450ms ease, opacity 450ms ease; cursor: pointer; }
 .workshop-recording-card[data-position="center"] { transform: none; z-index: 3; opacity: 1; cursor: default; }

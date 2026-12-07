@@ -153,11 +153,11 @@
             <div class="workshop-research-grid">
               <div class="workshop-leaderboards">
                 <h3>Competition leaderboards</h3>
-                ${[["Simulation leaderboard", "Preliminary simulation"], ["Real-robot leaderboard", "Final real-robot evaluation"]].map(([title, label]) => `
+                ${[["Simulation leaderboard", "Preliminary simulation", "#/leaderboard/preliminary"], ["Real-robot leaderboard", "Final real-robot evaluation", "#/leaderboard"]].map(([title, label, url]) => `
                   <article class="workshop-pending-item">
-                    <p class="workshop-muted">${label}</p><h4>${title}</h4>
+                    <p class="workshop-muted">${label}</p><h4><a href="${url}">${title}</a></h4>
                     <p class="workshop-release-date">Workshop announcement: 11 December 2026</p>
-                    <button class="button workshop-button-pending" type="button" disabled>${icon("clock-3")} Coming soon</button>
+                    <a class="button button-primary" href="${url}">View leaderboard ${icon("arrow-up-right")}</a>
                   </article>
                 `).join("")}
               </div>
@@ -200,7 +200,27 @@
               <div class="section-heading left"><p class="eyebrow">Recognition &amp; closing</p><h2>Awards &amp; Closing Remarks</h2></div>
               <p class="workshop-session-date">11 December 2026<br>12:35&ndash;12:45 PM AEDT</p>
             </div>
-            <table class="workshop-awards-table"><caption class="workshop-visually-hidden">Award recipients</caption><thead><tr><th scope="col">Award</th><th scope="col">Team</th><th scope="col">Affiliation</th></tr></thead><tbody><tr><td>First Prize</td><td>fmc3-no1</td><td>FMC3 Robotics / Shanghai Jiao Tong University / Renmin University of China</td></tr><tr><td>Second Prize</td><td>DareDone</td><td>D-Robotics</td></tr><tr><td>Second Prize</td><td>MIAA-HCC</td><td>South China University of Technology</td></tr><tr><td>Second Prize</td><td>koudeaikesi</td><td>IAII, Chinese Academy of Sciences</td></tr><tr><td>Second Prize</td><td>smallzhangiscodeing</td><td>IAII, Chinese Academy of Sciences</td></tr><tr><td>Second Prize</td><td>CEAT</td><td>Guangdong University of Technology</td></tr><tr><td>Third Prize</td><td>Hajimi</td><td>Technical University of Munich / Southeast University</td></tr><tr><td>Third Prize</td><td>PeaceVLA</td><td>Shandong University / Shenzhen Loop Area Institute / CUHK-Shenzhen / National University of Singapore</td></tr><tr><td>Third Prize</td><td>JIAPENG</td><td>Independent researcher</td></tr><tr><td>Third Prize</td><td>Team TüRbo</td><td>University of Tübingen / Oktonex</td></tr><tr><td>Third Prize</td><td>Owen</td><td>The University of Sydney</td></tr><tr><td>Third Prize</td><td>GDMEC</td><td>Guangdong Mechanical and Electrical Polytechnic</td></tr></tbody></table>
+            <div class="workshop-awards-shell">
+              <table class="workshop-awards-table">
+                <caption class="workshop-visually-hidden">Award recipients</caption>
+                <colgroup><col class="workshop-award-column"><col class="workshop-team-column"><col></colgroup>
+                <thead><tr><th scope="col">Award</th><th scope="col">Team</th><th scope="col">Affiliation</th></tr></thead>
+                <tbody>
+                <tr><td><span class="workshop-award-label workshop-award-gold">First Prize</span></td><td><strong>fmc3-no1</strong></td><td>FMC3 Robotics / Shanghai Jiao Tong University / Renmin University of China</td></tr>
+                <tr class="workshop-award-group-start"><td><span class="workshop-award-label workshop-award-silver">Second Prize</span></td><td><strong>DareDone</strong></td><td>D-Robotics</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-silver">Second Prize</span></td><td><strong>MIAA-HCC</strong></td><td>South China University of Technology</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-silver">Second Prize</span></td><td><strong>koudeaikesi</strong></td><td>IAII, Chinese Academy of Sciences</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-silver">Second Prize</span></td><td><strong>smallzhangiscodeing</strong></td><td>IAII, Chinese Academy of Sciences</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-silver">Second Prize</span></td><td><strong>CEAT</strong></td><td>Guangdong University of Technology</td></tr>
+                <tr class="workshop-award-group-start"><td><span class="workshop-award-label workshop-award-bronze">Third Prize</span></td><td><strong>Hajimi</strong></td><td>Technical University of Munich / Southeast University</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-bronze">Third Prize</span></td><td><strong>PeaceVLA</strong></td><td>Shandong University / Shenzhen Loop Area Institute / CUHK-Shenzhen / National University of Singapore</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-bronze">Third Prize</span></td><td><strong>JIAPENG</strong></td><td>Independent researcher</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-bronze">Third Prize</span></td><td><strong>Team TüRbo</strong></td><td>University of Tübingen / Oktonex</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-bronze">Third Prize</span></td><td><strong>Owen</strong></td><td>The University of Sydney</td></tr>
+                <tr><td><span class="workshop-award-label workshop-award-bronze">Third Prize</span></td><td><strong>GDMEC</strong></td><td>Guangdong Mechanical and Electrical Polytechnic</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>
       </div>
