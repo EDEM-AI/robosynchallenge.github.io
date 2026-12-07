@@ -2593,15 +2593,15 @@
                 ${activeView.teamFirst ? "" : "<th>Team</th>"}
                 <th>Score</th>
                 <th>Success</th>
-                <th>Steps</th>
-                <th>Inference (ms)</th>
+                <th>${activeView.finals ? "Completed" : "Steps"}</th>
+                <th>${activeView.finals ? "Notes" : "Inference (ms)"}</th>
               </tr>
             </thead>
             <tbody>
               ${rows.length
                 ? rows.map((row, index) => `
                   <tr class="${index < 3 ? "is-podium" : ""}">
-                    <td><strong class="rank-number">${index + 1}</strong></td>
+                    <td><strong class="rank-number${activeView.finals && ["gold", "silver", "bronze"].includes(row.award_tier) ? ` rank-award rank-award-${row.award_tier}` : ""}"${activeView.finals && row.award ? ` title="Overall ${escapeHtml(row.award)}"` : ""}>${activeView.finals ? row.rank : index + 1}</strong></td>
                     <td>
                       <div class="leaderboard-model">
                         <strong>${activeView.teamFirst ? escapeHtml(row.username_display) : row.result_url ? `<a href="${escapeHtml(row.result_url)}" target="_blank" rel="noreferrer">${escapeHtml(row.model_name)}</a>` : escapeHtml(row.model_name)}</strong>
@@ -2613,10 +2613,10 @@
                       </div>
                     </td>
                     ${activeView.teamFirst ? "" : `<td>${escapeHtml(row.username_display)}</td>`}
-                    <td><strong class="score-weighted">${formatScore(row.weighted_score)}</strong></td>
+                    <td><strong class="score-weighted">${activeView.finals ? Number(row.weighted_score).toFixed(3) : formatScore(row.weighted_score)}</strong></td>
                     <td><strong class="score-primary">${formatPercent(row.success_rate)}</strong></td>
-                    <td>${formatSteps(row.action_steps)}</td>
-                    <td>${formatInferenceMilliseconds(row.real_time)}</td>
+                    <td>${activeView.finals ? escapeHtml(row.completion_text) : formatSteps(row.action_steps)}</td>
+                    <td>${activeView.finals ? escapeHtml(row.result_note) : formatInferenceMilliseconds(row.real_time)}</td>
                   </tr>
                 `).join("")
                 : `<tr><td colspan="${activeView.teamFirst ? 6 : 7}" class="empty-table">${escapeHtml(fallbackTitle || emptyMessage)}</td></tr>`}
@@ -2855,9 +2855,12 @@
         renderSection(renderSubmissionDetailPage(route.id), "Submission");
         break;
       case "leaderboard":
-        renderSection(window.ROBO_SYN_PRELIMINARY.render(route.view, renderLeaderboardTable), "Preliminary Leaderboard");
+        const preliminary = route.view === "preliminary" || route.view?.startsWith("preliminary/");
+        const leaderboard = preliminary ? window.ROBO_SYN_PRELIMINARY : window.ROBO_SYN_FINAL_LEADERBOARD;
+        const leaderboardView = preliminary ? route.view.slice("preliminary".length).replace(/^\//, "") || "overall" : route.view;
+        renderSection(leaderboard.render(leaderboardView, renderLeaderboardTable), preliminary ? "Preliminary Leaderboard" : "Final Leaderboard");
         window.lucide?.createIcons();
-        window.ROBO_SYN_PRELIMINARY.init(route.view);
+        leaderboard.init(leaderboardView);
         break;
       case "results":
         renderSection(renderResultsPage(route.id), "Result Viewer");
@@ -3264,6 +3267,9 @@
     });
 
     window.addEventListener("hashchange", render);
+    window.addEventListener("rsc:finals-leaderboard", () => {
+      if (parseRoute(currentRoute()).name === "leaderboard") render();
+    });
     window.addEventListener("rsc:preliminary-leaderboard", () => {
       if (parseRoute(currentRoute()).name === "leaderboard") render();
     });

@@ -38,7 +38,7 @@
   function render(view = "overall", renderTable) {
     if (!views.some(([id]) => id === view)) view = "overall";
     if (!data && !loading && !error) void load();
-    const heading = `<section class="page-hero shell leaderboard-hero"><span class="eyebrow">Preliminary simulation</span><h1>Preliminary leaderboard.</h1><p class="lead narrow">Ranked by the FAQ weighted score across success rate, action efficiency, and inference efficiency.</p></section>`;
+    const heading = `<section class="page-hero shell leaderboard-hero"><span class="eyebrow">Preliminary simulation</span><h1>Preliminary leaderboard.</h1><p class="lead narrow">Ranked by the FAQ weighted score across success rate, action efficiency, and inference efficiency. <a href="#/leaderboard">View the final real-robot leaderboard</a>.</p></section>`;
     if (loading) return `${heading}<section class="section shell"><p role="status">Loading preliminary results...</p></section>`;
     if (error) return `${heading}<section class="section shell"><p role="alert">${escape(error)}</p><button type="button" class="button button-secondary" data-preliminary-refresh>Retry</button></section>`;
     return `${heading}<div class="leaderboard-stack preliminary-leaderboard">${views.map(([id, label]) => {
