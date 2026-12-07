@@ -2616,7 +2616,7 @@
                     <td><strong class="score-weighted">${activeView.finals ? Number(row.weighted_score).toFixed(3) : formatScore(row.weighted_score)}</strong></td>
                     <td><strong class="score-primary">${formatPercent(row.success_rate)}</strong></td>
                     <td>${formatSteps(row.action_steps)}</td>
-                    <td${activeView.finals ? ` title="${escapeHtml(row.inference_timing_scope)} ${row.inference_calls} recorded calls."` : ""}>${formatInferenceMilliseconds(row.real_time)}</td>
+                    <td${activeView.finals ? ` title="${escapeHtml(row.inference_timing_scope)} ${row.inference_calls} recorded calls."` : ""}>${activeView.finals && row.inference_display === "failed" ? "failed" : formatInferenceMilliseconds(row.real_time)}</td>
                   </tr>
                 `).join("")
                 : `<tr><td colspan="${activeView.teamFirst ? 6 : 7}" class="empty-table">${escapeHtml(fallbackTitle || emptyMessage)}</td></tr>`}

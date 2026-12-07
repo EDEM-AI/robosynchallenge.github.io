@@ -265,10 +265,11 @@
           "weighted_score": 9.375,
           "rank": 13,
           "action_steps": 902.38,
-          "real_time": null,
+          "real_time": 0.6558099415298329,
           "inference_calls": 66700,
           "metrics_episodes": 180,
-          "inference_timing_scope": "Equal-weight mean of the ten task mean client-observed policy RPC durations, including transport; not GPU-only compute time. Unmeasured task timing is not zero-filled."
+          "inference_timing_scope": "Equal-weight mean of the nine measured task policy RPC durations, including transport. Sample Loading was adjudicated zero without measured timing and is excluded; not GPU-only compute time.",
+          "inference_tasks_measured": 9
         },
         {
           "team_id": "finalist_05",
@@ -4078,7 +4079,8 @@
           "real_time": null,
           "inference_calls": 0,
           "metrics_episodes": 0,
-          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
+          "inference_timing_scope": "Official zero adjudication: no physical policy timing was measured.",
+          "inference_display": "failed"
         },
         {
           "team_id": "finalist_21",
@@ -4102,5 +4104,5 @@
     }
   ],
   "metrics_source": "All 3780 scored physical attempt identities matched to station result manifests and metrics on 2026-12-07. Archived/invalid attempts excluded. Raw evidence remains unchanged.",
-  "metrics_aggregation": "Action Steps: successful episodes use recorded action steps; failed episodes count as 1000. Unmeasured official zero adjudications receive the 1000-step display penalty, not a measured execution. Mean over 20 task slots or 200 overall. Task Inference (ms): recorded policy RPC duration divided by recorded call count across successful and failed episodes. Overall Inference: equal-weight mean of the ten task means, matching the preliminary aggregation; unavailable task timing stays unset. No fixed failure-time penalty and no invented zero-time samples. Raw evidence, scores and ranks unchanged."
+  "metrics_aggregation": "Action Steps: successful episodes use recorded action steps; failed episodes count as 1000. Unmeasured official zero adjudications receive the 1000-step display penalty, not a measured execution. Mean over 20 task slots or 200 overall. Task Inference (ms): recorded policy RPC duration divided by recorded call count across successful and failed episodes. Overall Inference: equal-weight mean of task means. Per organizer instruction, finalist_19 excludes its unmeasured Sample Loading and averages the other nine tasks; that task displays failed. All other teams average ten tasks. No fixed failure-time penalty and no invented zero-time samples. Raw evidence, scores and ranks unchanged."
 }
