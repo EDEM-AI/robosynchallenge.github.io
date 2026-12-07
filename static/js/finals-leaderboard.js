@@ -37,8 +37,6 @@
     }
     return `${heading}<div class="leaderboard-stack preliminary-leaderboard">${tables.map(table => renderTable(table.rows.map(row => ({
       ...row, username_display: row.team_name, rank_badge: "", result_url: "", protocol_url: "", evaluation_id: "",
-      completion_text: `${row.completed}/${row.total_slots}`,
-      result_note: row.adjudicated_zero ? `${row.adjudicated_zero} adjudicated zero` : "—",
     })), { id: table.id, label: table.label, teamFirst: true, finals: true })).join("")}</div>`;
   }
 

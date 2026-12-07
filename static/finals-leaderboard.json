@@ -25,7 +25,12 @@
           "weighted_score": 58.5,
           "rank": 1,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 408.665,
+          "real_time": 0.4870333673424399,
+          "inference_calls": 24952,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -40,7 +45,12 @@
           "weighted_score": 50.625,
           "rank": 2,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 403.16,
+          "real_time": 1.8153228709608789,
+          "inference_calls": 13733,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -55,7 +65,12 @@
           "weighted_score": 39.75,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 573.585,
+          "real_time": 0.8837264790862313,
+          "inference_calls": 35334,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -70,7 +85,12 @@
           "weighted_score": 36.375,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 649.305,
+          "real_time": 2.0854878136713695,
+          "inference_calls": 20176,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -85,7 +105,12 @@
           "weighted_score": 36.0,
           "rank": 5,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 623.305,
+          "real_time": 1.5160146983839273,
+          "inference_calls": 20856,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -100,7 +125,12 @@
           "weighted_score": 25.5,
           "rank": 6,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 539.365,
+          "real_time": 1.0051394751064187,
+          "inference_calls": 10683,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -115,7 +145,12 @@
           "weighted_score": 22.875,
           "rank": 7,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 715.18,
+          "real_time": 0.7101595402057381,
+          "inference_calls": 24310,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -128,7 +163,14 @@
           "completed": 200,
           "success_rate": 27.0,
           "weighted_score": 20.25,
-          "rank": 8
+          "rank": 8,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 709.555,
+          "real_time": 5.52784769874245,
+          "inference_calls": 4061,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -143,7 +185,12 @@
           "weighted_score": 19.875,
           "rank": 9,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 744.685,
+          "real_time": 1.8451030385759355,
+          "inference_calls": 14922,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -156,7 +203,14 @@
           "completed": 200,
           "success_rate": 25.0,
           "weighted_score": 18.75,
-          "rank": 10
+          "rank": 10,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 783.41,
+          "real_time": 1.1129183417406103,
+          "inference_calls": 15699,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -171,7 +225,12 @@
           "weighted_score": 15.375,
           "rank": 11,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 738.625,
+          "real_time": 2.106944262350305,
+          "inference_calls": 14798,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -186,7 +245,12 @@
           "weighted_score": 13.5,
           "rank": 12,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 652.89,
+          "real_time": 0.7939059526432884,
+          "inference_calls": 14168,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -199,7 +263,12 @@
           "completed": 200,
           "success_rate": 12.5,
           "weighted_score": 9.375,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 370.49444444444447,
+          "real_time": 0.6982105459871683,
+          "inference_calls": 66700,
+          "metrics_episodes": 180,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -212,7 +281,12 @@
           "completed": 200,
           "success_rate": 9.5,
           "weighted_score": 7.125,
-          "rank": 14
+          "rank": 14,
+          "action_steps": 652.59,
+          "real_time": 0.7439779487172913,
+          "inference_calls": 33390,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -225,7 +299,12 @@
           "completed": 200,
           "success_rate": 1.5,
           "weighted_score": 1.125,
-          "rank": 15
+          "rank": 15,
+          "action_steps": 467.02,
+          "real_time": 2.2776052784554923,
+          "inference_calls": 9384,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -238,7 +317,12 @@
           "completed": 200,
           "success_rate": 1.0,
           "weighted_score": 0.75,
-          "rank": 16
+          "rank": 16,
+          "action_steps": 523.53,
+          "real_time": 0.5663083191353254,
+          "inference_calls": 104714,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -251,7 +335,12 @@
           "completed": 200,
           "success_rate": 0.5,
           "weighted_score": 0.375,
-          "rank": 17
+          "rank": 17,
+          "action_steps": 121.5,
+          "real_time": 1.051551529609487,
+          "inference_calls": 24301,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -264,7 +353,12 @@
           "completed": 200,
           "success_rate": 0.5,
           "weighted_score": 0.375,
-          "rank": 17
+          "rank": 17,
+          "action_steps": 304.605,
+          "real_time": 0.4881629208429756,
+          "inference_calls": 60958,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -277,7 +371,12 @@
           "completed": 200,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 19
+          "rank": 19,
+          "action_steps": 512.665,
+          "real_time": 0.4753628579526828,
+          "inference_calls": 86668,
+          "metrics_episodes": 200,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -298,7 +397,12 @@
           "weighted_score": 75.0,
           "rank": 1,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 75.15,
+          "real_time": 0.8874172835199174,
+          "inference_calls": 1506,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -313,7 +417,12 @@
           "weighted_score": 75.0,
           "rank": 1,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 227.05,
+          "real_time": 0.36090942978192,
+          "inference_calls": 3523,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -328,7 +437,12 @@
           "weighted_score": 75.0,
           "rank": 1,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 27.7,
+          "real_time": 1.3310612385319807,
+          "inference_calls": 49,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -343,7 +457,12 @@
           "weighted_score": 71.25,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 213.25,
+          "real_time": 0.46817429673584443,
+          "inference_calls": 4266,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_01",
@@ -358,7 +477,12 @@
           "weighted_score": 67.5,
           "rank": 5,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 130.65,
+          "real_time": 3.2945444291186976,
+          "inference_calls": 135,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -373,7 +497,12 @@
           "weighted_score": 63.75,
           "rank": 6,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 274.2,
+          "real_time": 0.41582540179355415,
+          "inference_calls": 5038,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -388,7 +517,12 @@
           "weighted_score": 60.0,
           "rank": 7,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 370.75,
+          "real_time": 1.6795562141970868,
+          "inference_calls": 748,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -403,7 +537,12 @@
           "weighted_score": 60.0,
           "rank": 7,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 478.75,
+          "real_time": 0.5572299959263571,
+          "inference_calls": 7177,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -418,7 +557,12 @@
           "weighted_score": 45.0,
           "rank": 9,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 452.85,
+          "real_time": 2.167255098913788,
+          "inference_calls": 910,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -433,7 +577,12 @@
           "weighted_score": 41.25,
           "rank": 10,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 609.75,
+          "real_time": 0.33405047033956126,
+          "inference_calls": 5744,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -446,7 +595,12 @@
           "completed": 20,
           "success_rate": 55.0,
           "weighted_score": 41.25,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 605.35,
+          "real_time": 0.329588174042348,
+          "inference_calls": 12107,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -459,7 +613,14 @@
           "completed": 20,
           "success_rate": 55.0,
           "weighted_score": 41.25,
-          "rank": 10
+          "rank": 10,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 550.2,
+          "real_time": 1.622182788988974,
+          "inference_calls": 1104,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -472,7 +633,14 @@
           "completed": 20,
           "success_rate": 35.0,
           "weighted_score": 26.25,
-          "rank": 13
+          "rank": 13,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 877.1,
+          "real_time": 1.7937755118236127,
+          "inference_calls": 543,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -485,7 +653,12 @@
           "completed": 20,
           "success_rate": 20.0,
           "weighted_score": 15.0,
-          "rank": 14
+          "rank": 14,
+          "action_steps": 173.4,
+          "real_time": 0.35266150545488295,
+          "inference_calls": 3469,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -498,7 +671,12 @@
           "completed": 20,
           "success_rate": 15.0,
           "weighted_score": 11.25,
-          "rank": 15
+          "rank": 15,
+          "action_steps": 488.65,
+          "real_time": 1.475989597592948,
+          "inference_calls": 982,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -511,7 +689,12 @@
           "completed": 20,
           "success_rate": 10.0,
           "weighted_score": 7.5,
-          "rank": 16
+          "rank": 16,
+          "action_steps": 474.6,
+          "real_time": 0.4078011642776762,
+          "inference_calls": 9492,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -524,7 +707,12 @@
           "completed": 20,
           "success_rate": 5.0,
           "weighted_score": 3.75,
-          "rank": 17
+          "rank": 17,
+          "action_steps": 121.45,
+          "real_time": 0.6292254944913064,
+          "inference_calls": 2432,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -537,7 +725,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 18
+          "rank": 18,
+          "action_steps": 113.1,
+          "real_time": 1.499037139452579,
+          "inference_calls": 2262,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -550,7 +743,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 18
+          "rank": 18,
+          "action_steps": 907.25,
+          "real_time": 0.46651874619295547,
+          "inference_calls": 18146,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -569,7 +767,14 @@
           "completed": 20,
           "success_rate": 85.0,
           "weighted_score": 63.75,
-          "rank": 1
+          "rank": 1,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 444.5,
+          "real_time": 1.6002570609641267,
+          "inference_calls": 276,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -584,7 +789,12 @@
           "weighted_score": 60.0,
           "rank": 2,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 372.65,
+          "real_time": 1.3205358251649644,
+          "inference_calls": 1973,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_01",
@@ -599,7 +809,12 @@
           "weighted_score": 52.5,
           "rank": 3,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 535.75,
+          "real_time": 2.8664623986194595,
+          "inference_calls": 539,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -614,7 +829,12 @@
           "weighted_score": 45.0,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 648.4,
+          "real_time": 2.72971563088284,
+          "inference_calls": 1517,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -629,7 +849,12 @@
           "weighted_score": 45.0,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 443.65,
+          "real_time": 0.3588928145625023,
+          "inference_calls": 7001,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -644,7 +869,12 @@
           "weighted_score": 45.0,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 509.15,
+          "real_time": 0.7722693929376386,
+          "inference_calls": 5314,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -659,7 +889,12 @@
           "weighted_score": 30.0,
           "rank": 7,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 496.45,
+          "real_time": 0.7973626130868267,
+          "inference_calls": 998,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -674,7 +909,12 @@
           "weighted_score": 18.75,
           "rank": 8,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 763.7,
+          "real_time": 0.874403794489557,
+          "inference_calls": 1531,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -689,7 +929,12 @@
           "weighted_score": 18.75,
           "rank": 8,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 659.55,
+          "real_time": 0.8743104350810613,
+          "inference_calls": 3470,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -704,7 +949,12 @@
           "weighted_score": 3.75,
           "rank": 10,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 916.5,
+          "real_time": 2.738139812432739,
+          "inference_calls": 770,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -719,7 +969,12 @@
           "weighted_score": 3.75,
           "rank": 10,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 742.35,
+          "real_time": 1.1831738162531558,
+          "inference_calls": 1488,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -732,7 +987,12 @@
           "completed": 20,
           "success_rate": 5.0,
           "weighted_score": 3.75,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 334.5,
+          "real_time": 0.6102954578368645,
+          "inference_calls": 6692,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -745,7 +1005,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 908.25,
+          "real_time": 2.135994945924921,
+          "inference_calls": 763,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -758,7 +1023,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 538.55,
+          "real_time": 0.7575538369987356,
+          "inference_calls": 10771,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -771,7 +1041,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 53.45,
+          "real_time": 2.4532741691184383,
+          "inference_calls": 1069,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -784,7 +1059,14 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 987.15,
+          "real_time": 1.035464378767125,
+          "inference_calls": 1975,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -797,7 +1079,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 31,
+          "real_time": 1.4776292552841388,
+          "inference_calls": 623,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -810,7 +1097,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 443,
+          "real_time": 3.240316353162414,
+          "inference_calls": 890,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -823,7 +1115,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 623.1,
+          "real_time": 0.5692490965549639,
+          "inference_calls": 12462,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -844,7 +1141,12 @@
           "weighted_score": 56.25,
           "rank": 1,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 438.9,
+          "real_time": 2.201260635441474,
+          "inference_calls": 441,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -859,7 +1161,12 @@
           "weighted_score": 56.25,
           "rank": 1,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 423.25,
+          "real_time": 3.66536200385757,
+          "inference_calls": 534,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -872,7 +1179,14 @@
           "completed": 20,
           "success_rate": 60.0,
           "weighted_score": 45.0,
-          "rank": 3
+          "rank": 3,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 606.3,
+          "real_time": 0.49899467257265734,
+          "inference_calls": 1218,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -887,7 +1201,12 @@
           "weighted_score": 45.0,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 608.55,
+          "real_time": 4.9163878208990335,
+          "inference_calls": 765,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -902,7 +1221,12 @@
           "weighted_score": 33.75,
           "rank": 5,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 724.55,
+          "real_time": 0.6752440248915916,
+          "inference_calls": 5789,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -917,7 +1241,12 @@
           "weighted_score": 18.75,
           "rank": 6,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 576.65,
+          "real_time": 2.958209655703647,
+          "inference_calls": 581,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -932,7 +1261,12 @@
           "weighted_score": 18.75,
           "rank": 6,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 823.8,
+          "real_time": 3.128880220718583,
+          "inference_calls": 1650,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -947,7 +1281,12 @@
           "weighted_score": 18.75,
           "rank": 6,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 774.55,
+          "real_time": 2.282042746210366,
+          "inference_calls": 1551,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -960,7 +1299,12 @@
           "completed": 20,
           "success_rate": 10.0,
           "weighted_score": 7.5,
-          "rank": 9
+          "rank": 9,
+          "action_steps": 557.1,
+          "real_time": 4.873153493647327,
+          "inference_calls": 469,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -973,7 +1317,14 @@
           "completed": 20,
           "success_rate": 10.0,
           "weighted_score": 7.5,
-          "rank": 9
+          "rank": 9,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 800.8,
+          "real_time": 6.5427165479200085,
+          "inference_calls": 512,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -988,7 +1339,12 @@
           "weighted_score": 7.5,
           "rank": 9,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 920.75,
+          "real_time": 0.7942907411993361,
+          "inference_calls": 1842,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -1003,7 +1359,12 @@
           "weighted_score": 3.75,
           "rank": 12,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 878.6,
+          "real_time": 0.329827574148904,
+          "inference_calls": 2198,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -1018,7 +1379,12 @@
           "weighted_score": 0.0,
           "rank": 13,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 859.1,
+          "real_time": 0.6909212952209094,
+          "inference_calls": 673,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -1031,7 +1397,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 380.55,
+          "real_time": 0.5148531333532581,
+          "inference_calls": 7613,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -1044,7 +1415,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 101.15,
+          "real_time": 0.7248007296789122,
+          "inference_calls": 2023,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -1057,7 +1433,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 66.85,
+          "real_time": 0.8793419456057467,
+          "inference_calls": 1346,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -1070,7 +1451,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 266.2,
+          "real_time": 2.980668912370732,
+          "inference_calls": 541,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -1083,7 +1469,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 461.75,
+          "real_time": 0.3138087634301823,
+          "inference_calls": 9235,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -1096,7 +1487,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 458.7,
+          "real_time": 0.4182644738836136,
+          "inference_calls": 9177,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -1117,7 +1513,12 @@
           "weighted_score": 75.0,
           "rank": 1,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 302.2,
+          "real_time": 3.247708445064938,
+          "inference_calls": 406,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_01",
@@ -1132,7 +1533,12 @@
           "weighted_score": 71.25,
           "rank": 2,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 390.5,
+          "real_time": 0.5478559871429443,
+          "inference_calls": 399,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -1147,7 +1553,12 @@
           "weighted_score": 67.5,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 290.95,
+          "real_time": 3.244478003233384,
+          "inference_calls": 365,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -1162,7 +1573,12 @@
           "weighted_score": 63.75,
           "rank": 4,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 499.85,
+          "real_time": 2.437417575570782,
+          "inference_calls": 1006,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -1177,7 +1593,12 @@
           "weighted_score": 63.75,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 529.6,
+          "real_time": 1.9499614510644265,
+          "inference_calls": 1072,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -1192,7 +1613,12 @@
           "weighted_score": 63.75,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 462.8,
+          "real_time": 0.7748488237783273,
+          "inference_calls": 928,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -1205,7 +1631,12 @@
           "completed": 20,
           "success_rate": 75.0,
           "weighted_score": 56.25,
-          "rank": 7
+          "rank": 7,
+          "action_steps": 301.9,
+          "real_time": 0.47917556113076415,
+          "inference_calls": 6038,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -1218,7 +1649,14 @@
           "completed": 20,
           "success_rate": 65.0,
           "weighted_score": 48.75,
-          "rank": 8
+          "rank": 8,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 483.8,
+          "real_time": 6.9971160032793005,
+          "inference_calls": 301,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -1233,7 +1671,12 @@
           "weighted_score": 41.25,
           "rank": 9,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 733.05,
+          "real_time": 0.3666631262513132,
+          "inference_calls": 1744,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -1248,7 +1691,12 @@
           "weighted_score": 41.25,
           "rank": 9,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 848.4,
+          "real_time": 2.5492709252619883,
+          "inference_calls": 2123,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -1263,7 +1711,12 @@
           "weighted_score": 18.75,
           "rank": 11,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 819,
+          "real_time": 2.3515070654017065,
+          "inference_calls": 1640,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -1278,7 +1731,12 @@
           "weighted_score": 15.0,
           "rank": 12,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 644.5,
+          "real_time": 0.39935258966455145,
+          "inference_calls": 538,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -1291,7 +1749,14 @@
           "completed": 20,
           "success_rate": 20.0,
           "weighted_score": 15.0,
-          "rank": 12
+          "rank": 12,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 898.75,
+          "real_time": 0.5139723034534684,
+          "inference_calls": 1799,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -1304,7 +1769,12 @@
           "completed": 20,
           "success_rate": 5.0,
           "weighted_score": 3.75,
-          "rank": 14
+          "rank": 14,
+          "action_steps": 630.15,
+          "real_time": 4.720378599102377,
+          "inference_calls": 532,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -1317,7 +1787,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 15
+          "rank": 15,
+          "action_steps": 720.95,
+          "real_time": 0.3655527375189351,
+          "inference_calls": 14420,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -1330,7 +1805,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 15
+          "rank": 15,
+          "action_steps": 40.55,
+          "real_time": 1.1019837659656337,
+          "inference_calls": 811,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -1343,7 +1823,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 15
+          "rank": 15,
+          "action_steps": 532.9,
+          "real_time": 0.6041016569912941,
+          "inference_calls": 10659,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -1356,7 +1841,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 15
+          "rank": 15,
+          "action_steps": 163.95,
+          "real_time": 1.6568861022171106,
+          "inference_calls": 335,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -1369,7 +1859,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 15
+          "rank": 15,
+          "action_steps": 580.45,
+          "real_time": 0.47825685864406914,
+          "inference_calls": 11609,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -1390,7 +1885,12 @@
           "weighted_score": 56.25,
           "rank": 1,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 463.4,
+          "real_time": 2.6228178686715355,
+          "inference_calls": 473,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -1405,7 +1905,12 @@
           "weighted_score": 56.25,
           "rank": 1,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 700.55,
+          "real_time": 0.628360668035215,
+          "inference_calls": 4666,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -1420,7 +1925,12 @@
           "weighted_score": 52.5,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 614.15,
+          "real_time": 2.796002162834233,
+          "inference_calls": 773,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -1435,7 +1945,12 @@
           "weighted_score": 33.75,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 754.4,
+          "real_time": 6.424258259290563,
+          "inference_calls": 479,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -1450,7 +1965,12 @@
           "weighted_score": 26.25,
           "rank": 5,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 711.4,
+          "real_time": 1.075050026396608,
+          "inference_calls": 1427,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -1465,7 +1985,12 @@
           "weighted_score": 18.75,
           "rank": 6,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 705.35,
+          "real_time": 2.1560785429719904,
+          "inference_calls": 1414,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -1478,7 +2003,12 @@
           "completed": 20,
           "success_rate": 15.0,
           "weighted_score": 11.25,
-          "rank": 7
+          "rank": 7,
+          "action_steps": 644.1,
+          "real_time": 2.0058880207713825,
+          "inference_calls": 544,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -1493,7 +2023,12 @@
           "weighted_score": 11.25,
           "rank": 7,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 694.65,
+          "real_time": 1.6072399008054894,
+          "inference_calls": 1640,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -1508,7 +2043,12 @@
           "weighted_score": 11.25,
           "rank": 7,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 879.6,
+          "real_time": 3.0215805398891247,
+          "inference_calls": 1180,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -1523,7 +2063,12 @@
           "weighted_score": 7.5,
           "rank": 10,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 679.3,
+          "real_time": 2.131859601380802,
+          "inference_calls": 1361,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -1538,7 +2083,12 @@
           "weighted_score": 3.75,
           "rank": 11,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 578.95,
+          "real_time": 0.7089328241749461,
+          "inference_calls": 491,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -1551,7 +2101,12 @@
           "completed": 20,
           "success_rate": 5.0,
           "weighted_score": 3.75,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 128.1,
+          "real_time": 0.7043957705670933,
+          "inference_calls": 2563,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -1564,7 +2119,14 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 1000,
+          "real_time": 2.4955628854406253,
+          "inference_calls": 538,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -1577,7 +2139,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 458.95,
+          "real_time": 0.32957560289869614,
+          "inference_calls": 9179,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -1590,7 +2157,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 89.2,
+          "real_time": 1.0765719119999457,
+          "inference_calls": 1784,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -1603,7 +2175,14 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 959.35,
+          "real_time": 1.2775308616775676,
+          "inference_calls": 1920,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -1616,7 +2195,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 421.4,
+          "real_time": 0.34483796751176865,
+          "inference_calls": 8436,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -1629,7 +2213,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 839.85,
+          "real_time": 1.1287485271338078,
+          "inference_calls": 1681,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -1642,7 +2231,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 13
+          "rank": 13,
+          "action_steps": 255.4,
+          "real_time": 0.35535195167544387,
+          "inference_calls": 5110,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -1663,7 +2257,12 @@
           "weighted_score": 75.0,
           "rank": 1,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 390.8,
+          "real_time": 1.101126551193933,
+          "inference_calls": 3911,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_01",
@@ -1678,7 +2277,12 @@
           "weighted_score": 71.25,
           "rank": 2,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 244.95,
+          "real_time": 1.896177162489068,
+          "inference_calls": 250,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -1693,7 +2297,12 @@
           "weighted_score": 67.5,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 335.9,
+          "real_time": 3.4501500863942796,
+          "inference_calls": 683,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -1708,7 +2317,12 @@
           "weighted_score": 60.0,
           "rank": 4,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 545.75,
+          "real_time": 1.8586889627588246,
+          "inference_calls": 1366,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -1723,7 +2337,12 @@
           "weighted_score": 60.0,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 514.6,
+          "real_time": 5.995992165512164,
+          "inference_calls": 1030,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -1738,7 +2357,12 @@
           "weighted_score": 45.0,
           "rank": 6,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 597.25,
+          "real_time": 1.0576168339918794,
+          "inference_calls": 1197,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -1753,7 +2377,12 @@
           "weighted_score": 41.25,
           "rank": 7,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 535.45,
+          "real_time": 3.668902358137523,
+          "inference_calls": 1263,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -1766,7 +2395,14 @@
           "completed": 20,
           "success_rate": 45.0,
           "weighted_score": 33.75,
-          "rank": 8
+          "rank": 8,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 307.95,
+          "real_time": 9.47012700605347,
+          "inference_calls": 191,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -1779,7 +2415,14 @@
           "completed": 20,
           "success_rate": 45.0,
           "weighted_score": 33.75,
-          "rank": 8
+          "rank": 8,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 701.85,
+          "real_time": 1.552432035720304,
+          "inference_calls": 1406,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -1794,7 +2437,12 @@
           "weighted_score": 26.25,
           "rank": 10,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 660.1,
+          "real_time": 4.054933844926275,
+          "inference_calls": 1321,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -1807,7 +2455,12 @@
           "completed": 20,
           "success_rate": 20.0,
           "weighted_score": 15.0,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 358.75,
+          "real_time": 0.7533423250859499,
+          "inference_calls": 7176,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -1820,7 +2473,12 @@
           "completed": 20,
           "success_rate": 10.0,
           "weighted_score": 7.5,
-          "rank": 12
+          "rank": 12,
+          "action_steps": 688.6,
+          "real_time": 1.3861453742637835,
+          "inference_calls": 3451,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -1835,7 +2493,12 @@
           "weighted_score": 3.75,
           "rank": 13,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 834.6,
+          "real_time": 1.910808576178189,
+          "inference_calls": 1670,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -1850,7 +2513,12 @@
           "weighted_score": 0.0,
           "rank": 14,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 906.1,
+          "real_time": 2.2852484553980035,
+          "inference_calls": 761,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -1863,7 +2531,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 14
+          "rank": 14,
+          "action_steps": 700.55,
+          "real_time": 0.5805756259117272,
+          "inference_calls": 14012,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -1876,7 +2549,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 14
+          "rank": 14,
+          "action_steps": 248.15,
+          "real_time": 0.7166305078300568,
+          "inference_calls": 4963,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -1889,7 +2567,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 14
+          "rank": 14,
+          "action_steps": 74.2,
+          "real_time": 0.47954549237622235,
+          "inference_calls": 1489,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -1902,7 +2585,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 14
+          "rank": 14,
+          "action_steps": 262.85,
+          "real_time": 5.272467481007902,
+          "inference_calls": 529,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -1915,7 +2603,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 14
+          "rank": 14,
+          "action_steps": 380.2,
+          "real_time": 4.00075166914015,
+          "inference_calls": 486,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -1936,7 +2629,12 @@
           "weighted_score": 75.0,
           "rank": 1,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 330.05,
+          "real_time": 1.1433531657803329,
+          "inference_calls": 340,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -1951,7 +2649,12 @@
           "weighted_score": 75.0,
           "rank": 1,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 188.9,
+          "real_time": 0.8778550210010028,
+          "inference_calls": 2806,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -1966,7 +2669,12 @@
           "weighted_score": 75.0,
           "rank": 1,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 348.8,
+          "real_time": 0.9614366985737406,
+          "inference_calls": 4816,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -1981,7 +2689,12 @@
           "weighted_score": 48.75,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 600.35,
+          "real_time": 3.1677487239020596,
+          "inference_calls": 804,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -1996,7 +2709,12 @@
           "weighted_score": 22.5,
           "rank": 5,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 601.5,
+          "real_time": 1.3283926449300592,
+          "inference_calls": 1208,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -2011,7 +2729,12 @@
           "weighted_score": 18.75,
           "rank": 6,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 496.4,
+          "real_time": 0.6338720246502391,
+          "inference_calls": 497,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -2026,7 +2749,12 @@
           "weighted_score": 18.75,
           "rank": 6,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 507.05,
+          "real_time": 4.1437359639491245,
+          "inference_calls": 637,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -2039,7 +2767,14 @@
           "completed": 20,
           "success_rate": 15.0,
           "weighted_score": 11.25,
-          "rank": 8
+          "rank": 8,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 772.05,
+          "real_time": 1.169278677855483,
+          "inference_calls": 1548,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -2054,7 +2789,12 @@
           "weighted_score": 7.5,
           "rank": 9,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 906.4,
+          "real_time": 0.7707524451295316,
+          "inference_calls": 2829,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -2067,7 +2807,14 @@
           "completed": 20,
           "success_rate": 5.0,
           "weighted_score": 3.75,
-          "rank": 10
+          "rank": 10,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 854.45,
+          "real_time": 9.558350122709479,
+          "inference_calls": 527,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -2080,7 +2827,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 682.85,
+          "real_time": 0.9770209429591921,
+          "inference_calls": 2002,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -2095,7 +2847,12 @@
           "weighted_score": 0.0,
           "rank": 11,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 813.2,
+          "real_time": 1.9482265493637503,
+          "inference_calls": 1629,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -2108,7 +2865,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 494.75,
+          "real_time": 0.6136062277469313,
+          "inference_calls": 9895,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -2121,7 +2883,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 47.8,
+          "real_time": 1.0813387445136164,
+          "inference_calls": 956,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -2136,7 +2903,12 @@
           "weighted_score": 0.0,
           "rank": 11,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 934.5,
+          "real_time": 0.8899633878053844,
+          "inference_calls": 1871,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -2149,7 +2921,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 513.85,
+          "real_time": 0.39767302960610074,
+          "inference_calls": 10278,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -2162,7 +2939,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 820.95,
+          "real_time": 2.3999258038723643,
+          "inference_calls": 1643,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -2175,7 +2957,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 515.45,
+          "real_time": 0.840905547056075,
+          "inference_calls": 10311,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -2188,7 +2975,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 11
+          "rank": 11,
+          "action_steps": 59.75,
+          "real_time": 0.7639759035702848,
+          "inference_calls": 1195,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -2209,7 +3001,12 @@
           "weighted_score": 22.5,
           "rank": 1,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 821.2,
+          "real_time": 0.3403713671565894,
+          "inference_calls": 16427,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -2224,7 +3021,12 @@
           "weighted_score": 22.5,
           "rank": 1,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 759.05,
+          "real_time": 4.066685488388669,
+          "inference_calls": 955,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -2239,7 +3041,12 @@
           "weighted_score": 0.0,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 917.5,
+          "real_time": 5.523172233650846,
+          "inference_calls": 1229,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -2254,7 +3061,12 @@
           "weighted_score": 0.0,
           "rank": 3,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 363.7,
+          "real_time": 0.4070208500218951,
+          "inference_calls": 7275,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -2267,7 +3079,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "action_steps": 792,
+          "real_time": 1.5089065548054896,
+          "inference_calls": 666,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -2280,7 +3097,14 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 969.2,
+          "real_time": 8.858049196133045,
+          "inference_calls": 485,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -2295,7 +3119,12 @@
           "weighted_score": 0.0,
           "rank": 3,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 1000,
+          "real_time": 1.0069972697414633,
+          "inference_calls": 2000,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -2308,7 +3137,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "action_steps": 447.45,
+          "real_time": 0.8957269015581865,
+          "inference_calls": 8951,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -2321,7 +3155,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "action_steps": 342.3,
+          "real_time": 0.707363851687411,
+          "inference_calls": 6846,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -2336,7 +3175,12 @@
           "weighted_score": 0.0,
           "rank": 3,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 837.25,
+          "real_time": 0.7204717893628266,
+          "inference_calls": 3901,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -2351,7 +3195,12 @@
           "weighted_score": 0.0,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 664.5,
+          "real_time": 0.7907080416402238,
+          "inference_calls": 4121,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -2366,7 +3215,12 @@
           "weighted_score": 0.0,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 185.95,
+          "real_time": 3.837539710734985,
+          "inference_calls": 314,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -2379,7 +3233,14 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 741.25,
+          "real_time": 1.6968399920673713,
+          "inference_calls": 1486,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -2394,7 +3255,12 @@
           "weighted_score": 0.0,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 799.6,
+          "real_time": 4.995829761845227,
+          "inference_calls": 801,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -2409,7 +3275,12 @@
           "weighted_score": 0.0,
           "rank": 3,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 852.35,
+          "real_time": 2.2881154038052824,
+          "inference_calls": 1706,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -2422,7 +3293,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "action_steps": 441.2,
+          "real_time": 0.4374172937624714,
+          "inference_calls": 8826,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -2435,7 +3311,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "action_steps": 114.3,
+          "real_time": 3.7166783877089027,
+          "inference_calls": 236,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -2448,7 +3329,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "action_steps": 662.35,
+          "real_time": 0.9218650853580022,
+          "inference_calls": 13250,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -2461,7 +3347,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 3
+          "rank": 3,
+          "action_steps": 882.35,
+          "real_time": 0.32506243216951664,
+          "inference_calls": 17648,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -2482,7 +3373,12 @@
           "weighted_score": 56.25,
           "rank": 1,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 457,
+          "real_time": 0.8585802079422657,
+          "inference_calls": 462,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -2497,7 +3393,12 @@
           "weighted_score": 22.5,
           "rank": 2,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 832.85,
+          "real_time": 4.938657597793646,
+          "inference_calls": 1046,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -2512,7 +3413,12 @@
           "weighted_score": 18.75,
           "rank": 3,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 248.75,
+          "real_time": 8.509734047952703,
+          "inference_calls": 312,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -2525,7 +3431,14 @@
           "completed": 20,
           "success_rate": 15.0,
           "weighted_score": 11.25,
-          "rank": 4
+          "rank": 4,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 736.55,
+          "real_time": 3.8293497910667242,
+          "inference_calls": 370,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -2540,7 +3453,12 @@
           "weighted_score": 11.25,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 880,
+          "real_time": 1.0594427702900777,
+          "inference_calls": 4310,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -2555,7 +3473,12 @@
           "weighted_score": 7.5,
           "rank": 6,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 724.6,
+          "real_time": 3.3095188380270484,
+          "inference_calls": 1451,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -2570,7 +3493,12 @@
           "weighted_score": 3.75,
           "rank": 7,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 936.45,
+          "real_time": 1.0243668808274526,
+          "inference_calls": 1874,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -2585,7 +3513,12 @@
           "weighted_score": 3.75,
           "rank": 7,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 822.8,
+          "real_time": 0.4220806740853732,
+          "inference_calls": 2000,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -2600,7 +3533,12 @@
           "weighted_score": 3.75,
           "rank": 7,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 877.1,
+          "real_time": 0.9321564089226169,
+          "inference_calls": 1756,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -2615,7 +3553,12 @@
           "weighted_score": 0.0,
           "rank": 10,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 896.75,
+          "real_time": 3.7818838537562876,
+          "inference_calls": 1202,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -2630,7 +3573,12 @@
           "weighted_score": 0.0,
           "rank": 10,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 1000,
+          "real_time": 0.4729758653739673,
+          "inference_calls": 860,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -2643,7 +3591,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 565,
+          "real_time": 0.6014055218729673,
+          "inference_calls": 3804,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -2656,7 +3609,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 618.95,
+          "real_time": 0.6449028371962073,
+          "inference_calls": 12381,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -2669,7 +3627,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 63.2,
+          "real_time": 2.961376443375206,
+          "inference_calls": 1265,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -2682,7 +3645,14 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 10
+          "rank": 10,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 870.25,
+          "real_time": 1.5134482897328816,
+          "inference_calls": 1743,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -2695,7 +3665,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 333.7,
+          "real_time": 0.48721815474040725,
+          "inference_calls": 6676,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -2708,7 +3683,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 540.75,
+          "real_time": 2.3847429356606096,
+          "inference_calls": 1086,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -2721,7 +3701,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 398.25,
+          "real_time": 0.925839457848681,
+          "inference_calls": 7966,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -2734,7 +3719,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 492.95,
+          "real_time": 0.40204985359995515,
+          "inference_calls": 9861,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     },
@@ -2755,7 +3745,12 @@
           "weighted_score": 56.25,
           "rank": 1,
           "award": "First Prize",
-          "award_tier": "gold"
+          "award_tier": "gold",
+          "action_steps": 274.25,
+          "real_time": 0.16077244783486794,
+          "inference_calls": 5486,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_02",
@@ -2770,7 +3765,12 @@
           "weighted_score": 41.25,
           "rank": 2,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 385.2,
+          "real_time": 2.8570499367083264,
+          "inference_calls": 486,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_13",
@@ -2783,7 +3783,14 @@
           "completed": 20,
           "success_rate": 55.0,
           "weighted_score": 41.25,
-          "rank": 2
+          "rank": 2,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 746.95,
+          "real_time": 0.33219648506011196,
+          "inference_calls": 1500,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_14",
@@ -2798,7 +3805,12 @@
           "weighted_score": 37.5,
           "rank": 4,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 639.7,
+          "real_time": 4.652284955518698,
+          "inference_calls": 804,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_11",
@@ -2813,7 +3825,12 @@
           "weighted_score": 26.25,
           "rank": 5,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 655.05,
+          "real_time": 1.6932063757169276,
+          "inference_calls": 1324,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_04",
@@ -2828,7 +3845,12 @@
           "weighted_score": 18.75,
           "rank": 6,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 688.5,
+          "real_time": 1.698079437845494,
+          "inference_calls": 797,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_15",
@@ -2843,7 +3865,12 @@
           "weighted_score": 15.0,
           "rank": 7,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 879.1,
+          "real_time": 1.9885205222204274,
+          "inference_calls": 1760,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_06",
@@ -2856,7 +3883,14 @@
           "completed": 20,
           "success_rate": 10.0,
           "weighted_score": 7.5,
-          "rank": 8
+          "rank": 8,
+          "award": "Third Prize",
+          "award_tier": "bronze",
+          "action_steps": 621.2,
+          "real_time": 5.2680024380951975,
+          "inference_calls": 318,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_10",
@@ -2871,7 +3905,12 @@
           "weighted_score": 7.5,
           "rank": 8,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 846.7,
+          "real_time": 0.3564324375782733,
+          "inference_calls": 1639,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_09",
@@ -2884,7 +3923,12 @@
           "completed": 20,
           "success_rate": 5.0,
           "weighted_score": 3.75,
-          "rank": 10
+          "rank": 10,
+          "action_steps": 116.1,
+          "real_time": 0.8960574693484447,
+          "inference_calls": 2322,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_12",
@@ -2899,7 +3943,12 @@
           "weighted_score": 3.75,
           "rank": 10,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 179.75,
+          "real_time": 1.2881478753444264,
+          "inference_calls": 301,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_03",
@@ -2914,7 +3963,12 @@
           "weighted_score": 0.0,
           "rank": 12,
           "award": "Second Prize",
-          "award_tier": "silver"
+          "award_tier": "silver",
+          "action_steps": 590.1,
+          "real_time": 1.7611039409476237,
+          "inference_calls": 796,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_05",
@@ -2927,7 +3981,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 12
+          "rank": 12,
+          "action_steps": 452.5,
+          "real_time": 0.36468405536482507,
+          "inference_calls": 9052,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_07",
@@ -2942,7 +4001,12 @@
           "weighted_score": 0.0,
           "rank": 12,
           "award": "Third Prize",
-          "award_tier": "bronze"
+          "award_tier": "bronze",
+          "action_steps": 899.7,
+          "real_time": 1.0863291837643219,
+          "inference_calls": 1802,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_08",
@@ -2955,7 +4019,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 12
+          "rank": 12,
+          "action_steps": 400,
+          "real_time": 0.605634205630784,
+          "inference_calls": 8000,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_17",
@@ -2968,7 +4037,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 12
+          "rank": 12,
+          "action_steps": 509.5,
+          "real_time": 0.47681633604259605,
+          "inference_calls": 10193,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_18",
@@ -2981,7 +4055,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 12
+          "rank": 12,
+          "action_steps": 729.7,
+          "real_time": 1.899753095883704,
+          "inference_calls": 1461,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_19",
@@ -2994,7 +4073,12 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 12
+          "rank": 12,
+          "action_steps": null,
+          "real_time": null,
+          "inference_calls": 0,
+          "metrics_episodes": 0,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         },
         {
           "team_id": "finalist_21",
@@ -3007,9 +4091,16 @@
           "completed": 20,
           "success_rate": 0.0,
           "weighted_score": 0.0,
-          "rank": 12
+          "rank": 12,
+          "action_steps": 486.5,
+          "real_time": 1.9243731172709941,
+          "inference_calls": 974,
+          "metrics_episodes": 20,
+          "inference_timing_scope": "Mean client-observed policy RPC duration per returned chunk, including transport; not GPU-only compute time."
         }
       ]
     }
-  ]
+  ],
+  "metrics_source": "All 3780 scored physical attempt identities matched to station result manifests and metrics.json on 2026-12-07. Archived/invalid attempts and 20 unmeasured adjudications excluded from timing and step averages.",
+  "metrics_aggregation": "Action Steps: mean executed steps per measured episode. Inference (ms): sum of recorded inference_seconds divided by returned chunk count. No-return episodes do not create a zero timing sample. Overall pools the measured episodes/calls across ten tasks."
 }

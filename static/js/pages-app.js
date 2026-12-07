@@ -2589,12 +2589,12 @@
             <thead>
               <tr>
                 <th>Rank</th>
-                <th>${activeView.teamFirst ? "Team / Method" : "Model"}</th>
+                <th>${activeView.finals ? "Team" : activeView.teamFirst ? "Team / Method" : "Model"}</th>
                 ${activeView.teamFirst ? "" : "<th>Team</th>"}
                 <th>Score</th>
                 <th>Success</th>
-                <th>${activeView.finals ? "Completed" : "Steps"}</th>
-                <th>${activeView.finals ? "Notes" : "Inference (ms)"}</th>
+                <th>Action Steps</th>
+                <th>Inference (ms)</th>
               </tr>
             </thead>
             <tbody>
@@ -2605,7 +2605,7 @@
                     <td>
                       <div class="leaderboard-model">
                         <strong>${activeView.teamFirst ? escapeHtml(row.username_display) : row.result_url ? `<a href="${escapeHtml(row.result_url)}" target="_blank" rel="noreferrer">${escapeHtml(row.model_name)}</a>` : escapeHtml(row.model_name)}</strong>
-                        ${activeView.teamFirst ? `<small class="leaderboard-method">${escapeHtml(row.model_name)}</small>` : row.rank_badge || row.evaluation_id || row.protocol_url ? `<div>
+                        ${activeView.finals ? "" : activeView.teamFirst ? `<small class="leaderboard-method">${escapeHtml(row.model_name)}</small>` : row.rank_badge || row.evaluation_id || row.protocol_url ? `<div>
                           ${row.rank_badge ? `<span>${escapeHtml(row.rank_badge)}</span>` : ""}
                           ${row.evaluation_id ? `<a href="${routeHref(`results/${row.evaluation_id}`)}">View result -&gt;</a>` : ""}
                           ${row.protocol_url ? `<a href="${escapeHtml(row.protocol_url)}" target="_blank" rel="noreferrer">Protocol -&gt;</a>` : ""}
@@ -2615,8 +2615,8 @@
                     ${activeView.teamFirst ? "" : `<td>${escapeHtml(row.username_display)}</td>`}
                     <td><strong class="score-weighted">${activeView.finals ? Number(row.weighted_score).toFixed(3) : formatScore(row.weighted_score)}</strong></td>
                     <td><strong class="score-primary">${formatPercent(row.success_rate)}</strong></td>
-                    <td>${activeView.finals ? escapeHtml(row.completion_text) : formatSteps(row.action_steps)}</td>
-                    <td>${activeView.finals ? escapeHtml(row.result_note) : formatInferenceMilliseconds(row.real_time)}</td>
+                    <td>${formatSteps(row.action_steps)}</td>
+                    <td${activeView.finals ? ` title="${escapeHtml(row.inference_timing_scope)} ${row.inference_calls} recorded calls."` : ""}>${formatInferenceMilliseconds(row.real_time)}</td>
                   </tr>
                 `).join("")
                 : `<tr><td colspan="${activeView.teamFirst ? 6 : 7}" class="empty-table">${escapeHtml(fallbackTitle || emptyMessage)}</td></tr>`}

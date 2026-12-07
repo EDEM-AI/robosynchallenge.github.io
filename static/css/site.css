@@ -759,37 +759,20 @@ code {
 
 
 .rank-number.rank-award {
-  color: var(--medal-ink);
-  border: 1px solid var(--medal-edge);
-  background: linear-gradient(125deg, transparent 28%, rgba(255, 255, 255, 0.8) 39%, rgba(255, 255, 255, 0.16) 47%, transparent 52%),
-    linear-gradient(145deg, var(--medal-light) 0%, var(--medal-mid) 47%, var(--medal-dark) 70%, var(--medal-light) 100%);
-  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.9), inset 0 -2px 3px rgba(0, 0, 0, 0.16), 0 2px 4px rgba(16, 33, 45, 0.13);
-  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.55);
+  color: #403019;
+  background: #e4bd55;
 }
 
-.rank-award-gold {
-  --medal-ink: #49330c;
-  --medal-edge: #bd9135;
-  --medal-light: #fff0ad;
-  --medal-mid: #e8c35b;
-  --medal-dark: #ba8729;
+.rank-number.rank-award-silver {
+  color: #35414e;
+  background: #cbd2da;
 }
 
-.rank-award-silver {
-  --medal-ink: #343f4a;
-  --medal-edge: #a3adb8;
-  --medal-light: #f4f8fc;
-  --medal-mid: #c7d0da;
-  --medal-dark: #929faa;
+.rank-number.rank-award-bronze {
+  color: #4e2c18;
+  background: #ce966c;
 }
 
-.rank-award-bronze {
-  --medal-ink: #4c2814;
-  --medal-edge: #ac7049;
-  --medal-light: #f6d5b4;
-  --medal-mid: #d99e6b;
-  --medal-dark: #a7653c;
-}
 
 .leaderboard-model {
   display: grid;
