@@ -32,6 +32,42 @@
   })[char]);
   const icon = name => `<i data-lucide="${name}" aria-hidden="true"></i>`;
 
+  const papers = [
+    ["Failure-Driven Flywheel: A RoboSynChallenge Technical Report", "fmc3-no1"],
+    ["Synthetic Demonstration Design and Real-World Policy Adaptation for Bimanual Manipulation", "DareDone"],
+    ["SLA-TriMix: A RoboSynChallenge Technical Report", "MIAA-HCC", "https://arxiv.org/pdf/2612.14281"],
+    ["Phoenix: A Unified Visual Policy Pipeline for RoboSynChallenge", "koudeaikesi"],
+    ["Synthetic Data Coverage and Two Stage Adaptation of π0.5 for RoboSynChallenge", "smallzhangiscodeing"],
+    ["Two-Stage DM0.5 Adaptation with Verified Recovery Demonstrations", "CEAT"],
+    ["Data Curation and Stage-wise Policies for RoboSynChallenge 2026", "Hajimi", "https://arxiv.org/pdf/2612.10786"],
+    ["Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation", "PeaceVLA", "https://arxiv.org/pdf/2612.27965"],
+    ["Domain Alignment and Action Supervision for RoboSynChallenge 2026", "JIAPENG"],
+    ["TüRbo-π: Adapting Vision-Language-Action Policies with Targeted Synthetic Demonstrations", "Team TüRbo"],
+    ["Per-Task π0.5 with Targeted Synthetic Data: A RoboSynChallenge Technical Report", "Owen"],
+    ["Keypoint Perception and Expert-Chain Planning with Sim–Real Co-Training for Dual-Arm Manipulation", "GDMEC"],
+    ["Task-Specific ACT Policies with Recovery Supervision and Deployment Alignment for RoboSynChallenge 2026", "UESTC_ROBOT"],
+    ["WAM with Corrective Helpers: A RoboSynChallenge Technical Report", "OC-Manip"],
+    ["SZU-VCC Synapse: Adapting π0.5 for Bimanual Manipulation", "SZU-VCC Synapse"],
+    ["Initial RGB Perception and Template-Based Planning for RoboSynChallenge", "USTC-AC"],
+    ["Intelligent Dual-Arm Manipulation through Vision–Language Planning and Skill Execution", "luminbot"],
+    ["HiPA: History-Aware Policy Adaptation for the NeurIPS 2026 RoboSynChallenge", "Robo", "https://arxiv.org/pdf/2612.17883"],
+  ];
+  const photos = [
+    ["group", "Award recipients and organizers", "50% 92%"],
+    ["talk", "Finalist presentation", "50% 88%"],
+    ["certificate", "Awards ceremony", "50% 74%"],
+    ["recipient", "Awards ceremony", "50% 74%"],
+    ["award", "Awards ceremony", "50% 74%"],
+  ];
+
+  function photoPosition(index, selected) {
+    const offset = (index - selected + photos.length) % photos.length;
+    if (offset === 0) return "center";
+    if (offset === 1) return "right";
+    if (offset === photos.length - 1) return "left";
+    return "hidden";
+  }
+
   function render(contactEmail) {
     return `
       <div class="workshop-page">
@@ -163,9 +199,18 @@
               </div>
               <div class="workshop-papers">
                 <h3>Submitted papers</h3>
-                <p class="workshop-prose">Preliminary-round and finalist teams are invited to submit technical reports to the RoboSynChallenge workshop.</p>
-                <table class="workshop-paper-table"><caption class="workshop-visually-hidden">Submitted papers</caption><thead><tr><th scope="col">Paper</th><th scope="col">Team</th></tr></thead><tbody><tr><td colspan="2" class="workshop-table-empty">${icon("files")} Coming soon</td></tr></tbody></table>
-                <a class="button button-primary" href="#/workshop/submit">${icon("file-up")} Submit a paper</a>
+                <p class="workshop-prose">Technical reports from 18 teams. Select a linked title to read the paper.</p>
+                <div class="workshop-paper-scroll" tabindex="0" role="region" aria-label="Submitted papers">
+                  <table class="workshop-paper-table">
+                    <caption class="workshop-visually-hidden">Submitted papers</caption>
+                    <thead><tr><th scope="col">Paper</th><th scope="col">Team</th></tr></thead>
+                    <tbody>${papers.map(([title, team, pdf]) => `<tr>
+                      <td>${pdf ? `<a href="${escapeHtml(pdf)}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)} ↗</a>` : escapeHtml(title)}</td>
+                      <td>${escapeHtml(team)}</td>
+                    </tr>`).join("")}</tbody>
+                  </table>
+                </div>
+                <a class="button button-primary" href="#/workshop/submit">${icon("file-up")} Submission history</a>
               </div>
             </div>
           </div>
@@ -174,23 +219,22 @@
         <section id="workshop-presentations" class="section section-alt workshop-section">
           <div class="shell">
             <div class="workshop-heading-row">
-              <div class="section-heading left"><p class="eyebrow">Finalist recordings</p><h2>Finalist Presentations</h2></div>
-              <p class="workshop-session-date">11 December 2026<br>12:00&ndash;12:35 PM AEDT</p>
+              <div class="section-heading left"><p class="eyebrow">Finalist presentations &amp; awards</p><h2>Workshop Photos</h2></div>
+              <p class="workshop-session-date">11 December 2026<br>12:00&ndash;12:45 PM AEDT</p>
             </div>
-            <div class="workshop-recording-stage" tabindex="0" aria-label="Finalist presentation recordings">
-              ${[0, 1, 2].map(index => `
-                <button type="button" class="workshop-recording-card" data-recording-index="${index}" data-position="${["center", "right", "left"][index]}" ${index === 0 ? 'disabled aria-label="Recording coming soon"' : `aria-label="${index === 1 ? "Next" : "Previous"} presentation"`}>
-                  <span class="workshop-recording-screen"><span class="workshop-recording-play">${icon("circle-play")}</span><span>Coming soon</span></span>
-                  <span class="workshop-recording-caption">Finalist presentation</span>
+            <div class="workshop-recording-stage" tabindex="0" role="group" aria-label="Workshop photos">
+              ${photos.map(([file, caption, position], index) => `
+                <button type="button" class="workshop-recording-card" data-recording-index="${index}" data-position="${photoPosition(index, 0)}">
+                  <span class="workshop-recording-screen"><img src="static/assets/workshop/sydney-${file}.webp" alt="${caption}" style="object-position: ${position}" loading="lazy"></span>
+                  <span class="workshop-recording-caption">${caption}</span>
                 </button>
               `).join("")}
             </div>
             <div class="workshop-recording-controls">
-              <button class="workshop-icon-button" type="button" data-recording-step="-1" aria-label="Previous presentation" title="Previous presentation">${icon("arrow-left")}</button>
-              <button class="button workshop-button-pending" type="button" disabled>${icon("video")} Watch recording &middot; Coming soon</button>
-              <button class="workshop-icon-button" type="button" data-recording-step="1" aria-label="Next presentation" title="Next presentation">${icon("arrow-right")}</button>
+              <button class="workshop-icon-button" type="button" data-recording-step="-1" aria-label="Previous photo" title="Previous photo">${icon("arrow-left")}</button>
+              <span data-recording-status aria-live="polite"></span>
+              <button class="workshop-icon-button" type="button" data-recording-step="1" aria-label="Next photo" title="Next photo">${icon("arrow-right")}</button>
             </div>
-            <p class="workshop-visually-hidden" data-recording-status aria-live="polite">Recording coming soon</p>
           </div>
         </section>
 
@@ -261,14 +305,14 @@
     function selectRecording(step) {
       selectedRecording = (selectedRecording + step + recordingCards.length) % recordingCards.length;
       recordingCards.forEach((card, index) => {
-        const offset = (index - selectedRecording + recordingCards.length) % recordingCards.length;
-        const position = ["center", "right", "left"][offset];
+        const position = photoPosition(index, selectedRecording);
         card.dataset.position = position;
-        card.disabled = position === "center";
-        card.setAttribute("aria-label", position === "center" ? "Recording coming soon" : `${position === "left" ? "Previous" : "Next"} presentation`);
+        card.disabled = position === "center" || position === "hidden";
+        card.setAttribute("aria-label", position === "center" ? photos[index][1] : position === "left" ? "Previous photo" : "Next photo");
       });
-      root.querySelector("[data-recording-status]").textContent = `${step > 0 ? "Next" : "Previous"} presentation: recording coming soon`;
+      root.querySelector("[data-recording-status]").textContent = `${selectedRecording + 1} / ${photos.length}`;
     }
+    selectRecording(0);
     recordingCards.forEach(card => card.addEventListener("click", () => selectRecording(card.dataset.position === "left" ? -1 : 1)));
     root.querySelectorAll("[data-recording-step]").forEach(button => button.addEventListener("click", () => selectRecording(Number(button.dataset.recordingStep))));
     recordingStage.addEventListener("keydown", event => {
